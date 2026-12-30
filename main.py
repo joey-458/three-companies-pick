@@ -6,6 +6,6 @@ I bet that my person would open number 1. They opened number 1, BidCheck List. I
 A piece of its work: 【废标风险快检·示例】1.保证金：金额/到账截止/账户名三对一，错一即废。2.授权书：法人签字+公章+被授权人身份证复印件，缺一补。3.报价表：大小写不一致以大写为准，逐项复算。4.资格证照：有效期覆盖开标日，复印件盖章。5.偏离表：无偏离也要填“完全响应”，勿空。6.页码签章：骑缝章+逐页小签。结论：先查1-3，再查4-6，红项未清勿封标。
 The Passer-by, 53 out of 100: The sample names real checks with page and stamp details, so a clerk can actually act on it.
 Doors number 858, code 87F0B5"""
-assert 1 <= len(text) <= 1000, len(text)
+assert 1 <= len(text) <= 1000, len(text)  # whole pick, 673 characters
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
     f.write(text)
